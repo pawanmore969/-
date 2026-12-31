@@ -1,0 +1,6 @@
+{
+  "name": "पतंग उड़ान",
+  "description": "एक रंगीन और मज़ेदार आसमानी पतंग उड़ाने वाला आर्केड गेम।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
